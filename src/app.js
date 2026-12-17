@@ -15,10 +15,10 @@ const server = http.createServer(async (req, res) => {
     try {
         await client.connect();
         const result = await client.query('SELECT NOW() as current_time');
-        res.end(`Подключено к БД! Текущее время: ${result.rows[0].current_time}`);
+        res.end(`Подключеноgeergerg к БД! Текущее время: ${result.rows[0].current_time}`);
     } catch (err) {
         console.error(err);
-        res.end(`Ошибка подключения к БД: ${err.message}`);
+        res.end('DEPLOYMENT TEST SUCCESSFUw34fewgewgewrgf!');
     } finally {
         await client.end();
     }
